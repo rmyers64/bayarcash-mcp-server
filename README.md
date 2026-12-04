@@ -9,7 +9,11 @@ Use AI to manage Bayarcash payments. Create payment links, check transactions, a
 
 ## Quick Install
 
-**Smithery (Easiest):**
+**Hosted Remote MCP (No Local Setup):**
+*(Note: the legacy `smithery.ai/server/@webimpianteam/bayarcash-mcp-server` listing now returns HTTP 404.)*
+Connect directly via Streamable HTTP at `https://api.universalmcp.app/mcp/bayarcash` ([setup guide](https://universalmcp.app/mcp/bayarcash)).
+
+**Legacy Smithery CLI (deprecated — Smithery proxy shut down):**
 ```bash
 npx -y @smithery/cli install @webimpianteam/bayarcash-mcp-server --client claude
 ```
@@ -166,7 +170,7 @@ For more detailed examples and workflows, see **[USAGE.md](USAGE.md)**.
 
 ## Links
 
-- **Smithery Marketplace:** https://smithery.ai/server/@webimpianteam/bayarcash-mcp-server
+- **Hosted Remote Bayarcash MCP:** https://universalmcp.app/mcp/bayarcash (`https://api.universalmcp.app/mcp/bayarcash`) *(replaces shut-down `smithery.ai/server/@webimpianteam/bayarcash-mcp-server` 404 link)*
 - **Repository:** https://github.com/webimpianteam/bayarcash-mcp-server
 - **Bayarcash:** https://bayar.cash
 - **MCP Docs:** https://modelcontextprotocol.io
